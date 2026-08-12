@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品商业化评审"
+  short_description: "以证据化方法审查产品方向、功能迭代、商业闭环与投资价值"
+  default_prompt: "使用 $assess-product-commercial-viability 审查这个产品方向或功能迭代，并给出证据化判决与验证路径。"
